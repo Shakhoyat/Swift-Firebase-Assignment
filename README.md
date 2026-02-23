@@ -3,7 +3,6 @@
 
 A SwiftUI-based Notes application integrated with **Firebase Authentication** and **Cloud Firestore**, demonstrating full CRUD operations with user-specific data isolation.
 
-**Roll: 2107104**
 
 ---
 
@@ -40,53 +39,48 @@ If no user is signed in, the app presents email and password fields with **Sign 
 
 ![Authentication Screen](Screenshots/fire-1.png)
 
-### 3. Sign Up — New Account Creation
+### 3. Main Notes List (Empty State)
 
-A new user enters their email and password, then taps **Sign Up**. Firebase creates the account and automatically signs the user in.
+After signing up and logging in, the user lands on the **Notes** screen. On first login, the list is empty. The toolbar provides a **"+"** button to add notes and a **"Load Samples"** button to seed demo data.
 
-![Sign Up](Screenshots/fire2.png)
+![Empty Notes List](Screenshots/fire2.png)
 
-### 4. Main Notes List (Empty State)
+### 4. Adding New Notes
 
-After authentication, the user lands on the **Notes** screen. On first login, the list is empty. The toolbar provides a **"+"** button to add notes and a **"Load Samples"** button to seed demo data.
+Tapping **"+"** opens the **Add Note** sheet. Two new notes are added with title and content. On save, each note is written to Firestore with the current user's ID attached, and the list updates in real-time.
 
-![Empty Notes List](Screenshots/fire3.png)
+![New Notes Added](Screenshots/fire3.png)
 
-### 5. Adding a New Note
+### 5. Logging In to Another Account
 
-Tapping **"+"** opens the **Add Note** sheet with fields for title and content. On save, the note is written to Firestore with the current user's ID attached.
+The user signs out and logs in with a different account to demonstrate user-level data isolation. The second user sees an empty notes list since notes are scoped per user.
 
-![Add Note View](Screenshots/fire4.png)
+![Second Account Login](Screenshots/fire5.png)
 
-### 6. Notes List with Data
+### 6. Adding Notes on the Second Account
 
-After adding notes (or loading samples), the list displays each note's title and content preview. Each note shows a delete (trash) button on the right.
+The second user adds their own notes. These notes are stored in Firestore with the second user's `userId`, completely separate from the first account's data.
 
-![Notes List with Data](Screenshots/fire5.png)
+![Second Account Notes](Screenshots/fire7.png)
 
-### 7. Loading Sample Notes
 
-Tapping **"Load Samples"** seeds five pre-written notes covering topics like Core Data vs Firebase, MVVM architecture, UI/UX design, backend security, and project learnings.
+### 7. User-Specific Data Isolation
 
-![Sample Notes Loaded](Screenshots/fire6.png)
+Notes are stored with a `userId` field, so each user can only see their own notes. Below are the notes lists from both accounts side by side, demonstrating that users cannot see each other's data.
 
-### 8. Deleting a Note
+| User 1 | User 2 |
+|--------|--------|
+| ![User 1 Notes](Screenshots/fire7.png) | ![User 2 Notes](Screenshots/fire8.png) |
 
-Notes can be deleted by tapping the trash icon or by swiping to delete. The note is removed from Firestore in real-time, and the list updates automatically via the snapshot listener.
-
-![Delete Note](Screenshots/fire7.png)
-
-### 9. Firestore Database View
+### 8. Firebase Firestore Database View
 
 The Firestore console shows the `notes` collection with documents containing `title`, `content`, and `userId` fields — confirming successful cloud persistence and user-level data isolation.
 
-![Firestore Console](Screenshots/fire8.png)
+![Firestore Console](Screenshots/fire9.png)
 
-### 10. Sign Out
+### 9. Sign Out
 
 The **Sign Out** button at the bottom of the notes screen logs the user out and returns to the authentication screen.
-
-![Sign Out](Screenshots/fire9.png)
 
 ---
 
@@ -96,7 +90,7 @@ A full walkthrough of the app is available here:
 
 https://github.com/user-attachments/assets/ScreenRecording.mov
 
-> 📹 See [ScreenRecording.mov](ScreenRecording.mov) for a complete demo of the authentication flow, note creation, deletion, and sign-out process.
+>  See [ScreenRecording.mov](ScreenRecording.mov) for a complete demo of the authentication flow, note creation, deletion, and sign-out process.
 
 ---
 
