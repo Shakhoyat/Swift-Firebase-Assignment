@@ -1,10 +1,3 @@
-//
-//  firebasetestApp.swift
-//  firebasetest
-//
-//  Created by macos on 1/2/26.
-//
-
 import SwiftUI
 import Firebase
 
