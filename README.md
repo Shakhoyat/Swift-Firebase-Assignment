@@ -37,6 +37,12 @@ A SwiftUI-based Notes application integrated with **Firebase Authentication** an
 
 ---
 
+## 🎬 Watch It In Action
+
+[![Screen Recording](https://img.shields.io/badge/▶_Watch_Full_Demo-Firebase_Notes_App-red?style=for-the-badge&logo=googledrive)](https://drive.google.com/file/d/1rn06NuR5HIQKdDCIub85645v4ZdNCa6a/view?usp=sharing)
+
+---
+
 ## App Workflow
 
 ### 1. Firebase Configuration & App Launch
@@ -93,12 +99,6 @@ The **Sign Out** button at the bottom of the notes screen logs the user out and 
 
 ---
 
-## Screen Recording
-
-> See [Firebase-Recording.mov](Firebase-Recording.mov) for a complete demo of the authentication flow, note creation, deletion, and sign-out process.
-
----
-
 ## Key Features
 
 - **User-Specific Notes** — Each note stores a `userId`; queries filter by the authenticated user so users only see their own data.
@@ -148,6 +148,12 @@ A SwiftUI application that fetches country data from the **REST Countries API** 
 
 ---
 
+## 🎬 Watch It In Action
+
+[![Screen Recording](https://img.shields.io/badge/▶_Watch_Full_Demo-Country_Flag_Explorer-blue?style=for-the-badge&logo=googledrive)](https://drive.google.com/file/d/1HCgW7x3_vC539mJ4xNsrNBpgjY11CNMh/view?usp=sharing)
+
+---
+
 ## App Workflow
 
 ### 1. App Launch & Country List
@@ -189,12 +195,6 @@ After liking countries, the stat badges reflect the updated favorite counts. The
 ### 7. Sorting
 
 The toolbar sort menu offers **A → Z** and **Z → A** ordering. The selected sort option is applied to the filtered list in real-time.
-
----
-
-## Screen Recording
-
-> See [flag-api-recording.mov](flag-api-recording.mov) for a full walkthrough of country browsing, searching, favoriting, and detail views.
 
 ---
 
