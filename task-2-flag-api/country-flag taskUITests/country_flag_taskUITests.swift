@@ -1,10 +1,3 @@
-//
-//  country_flag_taskUITests.swift
-//  country-flag taskUITests
-//
-//  Created by Himel on 25/2/26.
-//
-
 import XCTest
 
 final class country_flag_taskUITests: XCTestCase {

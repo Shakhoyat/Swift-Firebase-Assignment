@@ -1,10 +1,3 @@
-//
-//  firebase_taskUITestsLaunchTests.swift
-//  firebase-taskUITests
-//
-//  Created by Himel on 23/2/26.
-//
-
 import XCTest
 
 final class firebase_taskUITestsLaunchTests: XCTestCase {

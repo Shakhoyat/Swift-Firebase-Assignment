@@ -1,10 +1,3 @@
-//
-//  AuthViewModel.swift
-//  firebasetest
-//
-//  Created by macos on 1/2/26.
-//
-
 import Foundation
 import SwiftUI
 import FirebaseAuth

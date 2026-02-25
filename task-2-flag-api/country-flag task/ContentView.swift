@@ -1,10 +1,3 @@
-//
-//  ContentView.swift
-//  country-flag task
-//
-//  Created by Himel on 25/2/26.
-//
-
 import SwiftUI
 
 struct ContentView: View {

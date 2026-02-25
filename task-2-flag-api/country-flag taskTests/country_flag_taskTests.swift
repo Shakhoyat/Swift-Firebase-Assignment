@@ -1,10 +1,3 @@
-//
-//  country_flag_taskTests.swift
-//  country-flag taskTests
-//
-//  Created by Himel on 25/2/26.
-//
-
 import Testing
 @testable import country_flag_task
 

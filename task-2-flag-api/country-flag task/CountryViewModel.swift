@@ -1,10 +1,3 @@
-//
-//  CountryViewModel.swift
-//  country-flag task
-//
-//  Created by Himel on 25/2/26.
-//
-
 import Foundation
 import SwiftUI
 

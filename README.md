@@ -156,33 +156,37 @@ On launch, the app fetches all countries from the REST Countries API. A loading 
 
 ![Country List](task-2-flag-api/ScreenShots/1.png)
 
-### 2. Adding Favorites
+### 2. Viewing Country List
 
-Each country row has a heart button to toggle favorites. Tapping it marks the country as a favorite (persisted via `UserDefaults`). The favorites count badge updates in real-time. The toolbar heart icon filters the list to show only favorited countries.
+Scrolling through the list reveals all fetched countries with their flags, common names, and official names. Each row includes a heart button for favoriting.
 
-![Adding Favorites](task-2-flag-api/ScreenShots/addinglike-2.png)
+![Viewing Countries](task-2-flag-api/ScreenShots/viewing-country-2.png)
 
-### 3. Favorites Filter & Stats
+### 3. Browsing Country Flags
 
-After liking countries, the stat badges reflect the updated counts. The **Showing** count changes when filters or search are active, giving a clear overview of the current view state.
+Tapping a country navigates to the detail view, showing a large flag image, common name, official name, and flag description (if available). Action buttons allow adding/removing favorites and sharing country info.
 
-![Favorites & Stats](task-2-flag-api/ScreenShots/2liked-3%20showing-6.png)
+![View Country](task-2-flag-api/ScreenShots/view-country-3.png)
 
-### 4. Viewing Country Details — Flag & Info
+### 4. Search Functionality
 
-Tapping a country navigates to the detail view, showing a large flag image, common name, official name, and flag description (if available). Tapping the flag opens a full-screen view. Action buttons allow adding/removing favorites and sharing country info.
+The search bar filters countries in real-time by common or official name. Typing any partial text instantly narrows the list. If no results match, an empty state with a magnifying glass icon is displayed.
 
-| Detail View 1 | Detail View 2 |
-|---------------|---------------|
-| ![Detail 1](task-2-flag-api/ScreenShots/viewing-flag-3.png) | ![Detail 2](task-2-flag-api/ScreenShots/viewing-flag-4.png) |
+![Searching Country](task-2-flag-api/ScreenShots/searching-country-4.png)
 
-### 5. Search Functionality
+### 5. Country Detail View
 
-The search bar filters countries in real-time by common or official name. Searching for "BD" or any partial text instantly narrows the list. If no results match, an empty state with a magnifying glass icon is displayed.
+The detail screen displays the full flag, official and common names, flag description, and action buttons for favoriting and sharing country info. Tapping the flag opens a full-screen viewer.
 
-![Search](task-2-flag-api/ScreenShots/searching-BD-5.png)
+![Show Details](task-2-flag-api/ScreenShots/show-details-5.png)
 
-### 6. Sorting
+### 6. Favorites & Updated Counts
+
+After liking countries, the stat badges reflect the updated favorite counts. The toolbar heart icon filters the list to show only favorited countries.
+
+![Favorites Updated](task-2-flag-api/ScreenShots/finally-like-counts-updated-6.png)
+
+### 7. Sorting
 
 The toolbar sort menu offers **A → Z** and **Z → A** ordering. The selected sort option is applied to the filtered list in real-time.
 
